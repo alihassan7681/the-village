@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+build/
+dist/
+*.spec
+*.db
+*.log
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+*.exe
